@@ -1,0 +1,263 @@
+<html lang="en">
+  <head>
+    <style>
+    body {
+    background: linear-gradient(90deg,hsl(0, 0%, 100%),hsl(0, 0%, 100%));
+    font-family: Arial, sans-serif;
+    }
+    
+    form{
+      text-align: left;
+      font-size: 22;
+    }
+    h1 {
+      color :hsl(230, 93.5%, 81.8%);
+    text-align: center;
+    } 
+    
+ header {
+            background: linear-gradient(90deg,hsl(230, 93.5%, 81.8%),hsl(230, 93.5%, 81.8%));
+            color: white;
+            padding: 2rem 0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            letter-spacing: 1px;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+            max-width: 800px;
+        }
+
+        .nav-container {
+            width: 100%;
+            background-color: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 50px;
+            padding: 0.8rem 2rem;
+            margin-top: 1rem;
+        }
+
+        nav ul {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+        }
+
+        nav ul li a:hover {
+            background-color: rgba(255,255,255,0.2);
+        }
+
+        .header-decoration {
+            position: absolute;
+            opacity: 0.1;
+        }
+
+        .circle-1 {
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: radial-gradient(circle, #ffffff 0%, transparent 70%);
+            top: -200px;
+            right: -100px;
+        }
+
+        .circle-2 {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: radial-gradient(circle, #ffffff 0%, transparent 70%);
+            bottom: -150px;
+            left: -100px;
+        }
+
+        footer {
+            background-color: hsl(230, 93.5%, 81.8%);
+            color: white;
+            padding: 2.5rem 0;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: auto;
+            padding: 0 2rem;
+        }
+
+        .footer-links {
+            margin-bottom: 1rem;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: 500;
+        }
+
+        .footer-links a:hover {
+            color:hsl(0, 0%, 100%);
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.2rem;
+            margin: 1rem 0;
+        }
+
+        .social-links a {
+            color: white;
+            font-size: 1.4rem;
+        }
+
+        .social-links a:hover {
+            color: #f13333;
+        }
+
+        .copyright {
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+
+        @media (max-width: 768px) {
+            .logo {
+                font-size: 2rem;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .info-section {
+                grid-template-columns: 1fr;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                gap: 0.5rem;
+                align-items: center;
+            }
+        }
+    </style>
+  </head>
+  <body>
+    <header>
+        <div class="header-decoration circle-1"></div>
+        <div class="header-decoration circle-2"></div>
+        <div class="header-content">
+            <div class="logo">🎨 DESIGN COMPETITION</div>
+            <div class="tagline">Temukan bakat desain terbaik di antara ribuan kreator berpengalaman</div>
+            <div class="nav-container">
+                <nav>
+                    <ul>
+                        <li><a href="Register.html">Daftar</a></li>
+                        <li><a href="Home.html">Home</a></li>
+                      
+                        <li><a href="Kontak.html">Kontak</a></li>
+                        <li><a href="Tentang.html">Tentang</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <h1>Pendaftaran Lomba Design <br> SMK MEDIA KARYA</h1>
+
+    <form action="" method="POST" enctype="multipart/form-data">
+      
+      <label>Nama Peserta:</label>
+      <br><br>
+      
+      <input type="text" name="Nama Rw" required>
+      <br><br>
+
+      <label for="">Tingkat Sekolah</label>
+      <select>
+        <option disabled selected>Pilih Kategori</option>
+        <option value="SMP">SMP</option>
+        
+        <option value="MTS">MTS</option>
+        
+        <option value="SMA">SMA</option>
+        
+        <option value="SMK">SMK</option>
+
+        <option value="MAN">MAN</option>
+      </select>
+
+      <br><br>
+      <label>Asal Sekolah:</label>
+      <br><br>
+     <input type="teks" name="Asal Sekolah">
+    
+      <br>
+      <br><br><label>Provinsi Sekolah:</label>
+      <br><br>
+      <input type="teks" name="gambar">
+      <br><br>
+
+      <br><label>Nomor Peserta: </label>
+      <br><br>
+      <input type="number" name="harga" required>
+      <br><br>
+
+
+      <label for="">Kontak Darurat:</label>
+      <br><br><input type="number" name="Kontak Darurat" required>
+      <br><br>
+
+     <button type="submit" name="submit">Daftar</button>
+    </form>
+
+     <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="Tentang.html">Tentang</a> | 
+                <a href="Home.html">Home</a> | 
+                <a href="Kontak.html">Kontak</a> | 
+                <a href="Register.html">Daftar</a>
+            </div>
+            <div class="social-links">
+                <li><a href="https://www.instagram.com/smk_mediakarya/">🅾</a></li> 
+                <li><a href="Home.html">🏠︎</a></li>
+              
+                <li><a href="https://www.google.com/maps/place/SMK+MEDIA+KARYA-JAKARTA/data=!4m2!3m1!1s0x0:0xaddf68e387865577?sa=X&ved=1t:2428&ictx=111">🗺️</a>
+            </div>
+            <div class="copyright">
+                &copy; 2030 Lomba Desain Tingkat Dki Jakarta. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+  </body>
+</html>
